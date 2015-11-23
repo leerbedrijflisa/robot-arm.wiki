@@ -12,8 +12,15 @@ This function is called in the **update void**. It scans the message and filters
 This function is called in the **start void**. It is a _Asynchronous_ function that basically waits for a connection without haveing to pause the player(Unity).
 ______
 
-# Start()
+## Start()
 ###Contains:
+
+`Application.runInBackground ` Keeps the player(Unity) running when it is running in the background.
+#####lolz
+`	1 |		int port = 9876;
+	2 |		IPAddress localhost = IPAddress.Parse("127.0.0.1");
+	3 |		_server = new TcpListener(localhost, port);
+`
 	1 |	void Start()
 	2 |	{
 	3 |		Application.runInBackground = true;
