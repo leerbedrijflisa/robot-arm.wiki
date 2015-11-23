@@ -17,7 +17,7 @@ ______
 
 `Application.runInBackground ` Keeps the player(Unity) running when it is running in the background.
 ###### Makes a socket and a listener
-`line 1-2`	Makes the socket(IP, port).	
+`line 1-2`	Makes the socket(IP, port).		
 `line 4`	Makes a TcpListner that listens for connections from TCP network clients.	
 
 	1 |		int port = 9876;
