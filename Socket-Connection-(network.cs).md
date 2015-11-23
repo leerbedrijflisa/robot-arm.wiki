@@ -13,7 +13,7 @@ This function is called in the **start void**. It is a _Asynchronous_ function t
 ______
 
 ## Start()
-###Contains:
+####Contains:
 
 `Application.runInBackground ` Keeps the player(Unity) running when it is running in the background.
 ###### Makes a socket and a listener
@@ -28,7 +28,7 @@ ______
 Starts listening and begins an _Asynchronous_operation to accept an incoming connection attempt.
 `_server.BeginAcceptTcpClient(new AsyncCallback(OnAcceptTcpClient), _server);`
 	
-### Explanation _Asynchronous_
+#### Explanation _Asynchronous_
 In computer programs, asynchronous operation means that a process operates independently of other processes, whereas synchronous operation means that the process runs only as a result of some other process being completed or handing off operation. A typical activity that might use a synchronous protocol would be a transmission of files from one point to another. As each transmission is received, a response is returned indicating success or the need to resend. Each successive transmission of data requires a response to the previous transmission before a new one can be initiated.
 
 # Update()
