@@ -24,7 +24,7 @@ Here is a deeper explanation in chronological order.
 	2 |		IPAddress localhost = IPAddress.Parse("127.0.0.1");
  	3 |		// Makes a listener
 	4 |		_server = new TcpListener(localhost, port);
-###### Begin listening Asynchronously
+###### Begin listening _Asynchronously_
 `_server.BeginAcceptTcpClient(new AsyncCallback(OnAcceptTcpClient), _server);`	
 Starts listening and begins an _Asynchronous_ operation to accept an incoming connection attempt.	
 	
