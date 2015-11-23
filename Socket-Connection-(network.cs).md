@@ -1,16 +1,16 @@
 # Start()
 Start is called exactly once in the lifetime of the script and is called before the Update.   
 
-	12|	void Start()
-	13|	{
-	14|		Application.runInBackground = true;
-	15| 	
-	16|		int port = 9876;
-	17|		IPAddress localhost = IPAddress.Parse("127.0.0.1");
-	18|		_server = new TcpListener(localhost, port);
-	19|		_server.Start();
-	20|		_server.BeginAcceptTcpClient(new AsyncCallback(OnAcceptTcpClient), _server);
-	21|	}
+	1|	void Start()
+	2|	{
+	3|		Application.runInBackground = true;
+	4| 	
+	5|		int port = 9876;
+	6|		IPAddress localhost = IPAddress.Parse("127.0.0.1");
+	7|		_server = new TcpListener(localhost, port);
+	8|		_server.Start();
+	9|		_server.BeginAcceptTcpClient(new AsyncCallback(OnAcceptTcpClient), _server);
+	10|	}
 ### Explanation void Start()
 `line 14`	Keeps the player(Unity) running when it is running in the background.	
 `line 16-17`	Makes the socket(IP, port).		
