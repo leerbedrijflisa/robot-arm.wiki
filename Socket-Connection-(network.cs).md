@@ -25,7 +25,7 @@ ______
  	3 |		// Makes a listener
 	4 |		_server = new TcpListener(localhost, port);
 ##### Begin listening Asynchronously
-Starts listening and begins an _Asynchronous_operation to accept an incoming connection attempt.	
+Starts listening and begins an _Asynchronous_ operation to accept an incoming connection attempt.	
 `_server.BeginAcceptTcpClient(new AsyncCallback(OnAcceptTcpClient), _server);`
 	
 #### Explanation _Asynchronous_
