@@ -16,11 +16,13 @@ ______
 ###Contains:
 
 `Application.runInBackground ` Keeps the player(Unity) running when it is running in the background.
-#####lolz
-`	1 |		int port = 9876;
+###### Makes a socket and a listener
+
+	1 |		int port = 9876;
 	2 |		IPAddress localhost = IPAddress.Parse("127.0.0.1");
-	3 |		_server = new TcpListener(localhost, port);
-`
+        3 |             // Makes a listener
+	4 |		_server = new TcpListener(localhost, port);
+
 	1 |	void Start()
 	2 |	{
 	3 |		Application.runInBackground = true;
