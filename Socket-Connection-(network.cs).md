@@ -17,27 +17,17 @@ ______
 
 `Application.runInBackground ` Keeps the player(Unity) running when it is running in the background.
 ###### Makes a socket and a listener
+`line 1-2`	Makes the socket(IP, port).		
+`line 4`	Makes a TcpListner that listens for connections from TCP network clients.	
 
 	1 |		int port = 9876;
 	2 |		IPAddress localhost = IPAddress.Parse("127.0.0.1");
  	3 |		// Makes a listener
 	4 |		_server = new TcpListener(localhost, port);
-
-	1 |	void Start()
-	2 |	{
-	3 |		Application.runInBackground = true;
-	4 | 	
-	5 |		int port = 9876;
-	6 |		IPAddress localhost = IPAddress.Parse("127.0.0.1");
-	7 |		_server = new TcpListener(localhost, port);
-	8 |		_server.Start();
-	9 |		_server.BeginAcceptTcpClient(new AsyncCallback(OnAcceptTcpClient), _server);
-	10|	}
-### Explanation void Start()
-`line 14`	Keeps the player(Unity) running when it is running in the background.	
-`line 16-17`	Makes the socket(IP, port).		
-`line 18`	Makes a TcpListner that listens for connections from TCP network clients.	
-`line 19-20`	Starts listening and begins an asynchronous operation to accept an incoming connection attempt.	
+##### Begin listening Asynchronously
+Starts listening and begins an _Asynchronous_operation to accept an incoming connection attempt.
+`_server.BeginAcceptTcpClient(new AsyncCallback(OnAcceptTcpClient), _server);`
+	
 ### Explanation _Asynchronous_
 In computer programs, asynchronous operation means that a process operates independently of other processes, whereas synchronous operation means that the process runs only as a result of some other process being completed or handing off operation. A typical activity that might use a synchronous protocol would be a transmission of files from one point to another. As each transmission is received, a response is returned indicating success or the need to resend. Each successive transmission of data requires a response to the previous transmission before a new one can be initiated.
 
