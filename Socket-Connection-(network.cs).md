@@ -12,16 +12,8 @@ This function is called in the **update void**. It scans the message and filters
 This function is called in the **start void**. It is a _Asynchronous_ function that basically waits for a connection without haveing to pause the player(Unity).
 ______
 
-
-
-
-
-
-
 # Start()
-Start is called exactly once in the lifetime of the script and is called before the Update.   
-
-Here is an example the start void.(last updated 23-11-2015)
+###Contains:
 	1 |	void Start()
 	2 |	{
 	3 |		Application.runInBackground = true;
