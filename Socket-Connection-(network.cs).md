@@ -17,7 +17,7 @@ ______
 
 `Application.runInBackground ` Keeps the player(Unity) running when it is running in the background.
 ###### Makes a socket and a listener
-`line 1-2`	Makes the socket(IP, port).		
+`line 1-2`	Makes the socket(IP, port).	
 `line 4`	Makes a TcpListner that listens for connections from TCP network clients.	
 
 	1 |		int port = 9876;
@@ -25,7 +25,7 @@ ______
  	3 |		// Makes a listener
 	4 |		_server = new TcpListener(localhost, port);
 ##### Begin listening Asynchronously
-Starts listening and begins an _Asynchronous_operation to accept an incoming connection attempt.
+Starts listening and begins an _Asynchronous_operation to accept an incoming connection attempt.	
 `_server.BeginAcceptTcpClient(new AsyncCallback(OnAcceptTcpClient), _server);`
 	
 #### Explanation _Asynchronous_
