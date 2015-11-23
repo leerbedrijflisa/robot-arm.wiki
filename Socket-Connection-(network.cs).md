@@ -1,7 +1,7 @@
 # File use
 ######This file cares for the connection between the player(Unity) and the client.
 ______
-Here a quick chronologic overview.
+Here is a quick chronologic overview.
 ### Void Start
 At the start of the program we want a connection that persists until the user decides to stop.
 ### Void Update
