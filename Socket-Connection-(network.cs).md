@@ -2,13 +2,15 @@
 This file cares for the connection between the player(Unity) and the client.
 ______
 Here a quick chronologic overview.
-### Start
+### Void Start
 At the start of the program we want a connection that persists until the user decides to stop.
-### Update
+### Void Update
 While having that connection we want to check for incomming messages.
-
-
-
+### ReceiveMessage()
+This function is called in the **update void**. It scans the message and filters out certain  keypresses that we want to give a specific function to. So basically this function filters the message and gives the converted message back.
+### OnAcceptTcpClient()
+This function is called in the **start void**. It is a _Asynchronous_ function that basically waits for a connection without haveing to pause the player(Unity).
+______
 
 
 
