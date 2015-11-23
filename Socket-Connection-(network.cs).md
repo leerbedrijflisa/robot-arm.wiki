@@ -31,19 +31,24 @@ Starts listening and begins an _Asynchronous_ operation to accept an incoming co
 #### Explanation _Asynchronous_
 In computer programs, asynchronous operation means that a process operates independently of other processes, whereas synchronous operation means that the process runs only as a result of some other process being completed or handing off operation. A typical activity that might use a synchronous protocol would be a transmission of files from one point to another. As each transmission is received, a response is returned indicating success or the need to resend. Each successive transmission of data requires a response to the previous transmission before a new one can be initiated.
 
-
-
-
-
-
-
-
 # Update()
 ####Contains:
 `if statement` with condition: `(_client != null && _client.Available > 0)`:	
 This if statement checks every frame(because of the `update()`) if the `_client` is full and is available.	
 `string message = ReceiveMessage();`:
 Will call the function `ReceiveMessage()` that will then filter the message and return a string(a deeper understanding of `ReceiveMessage()` is provided further in this wiki).
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
