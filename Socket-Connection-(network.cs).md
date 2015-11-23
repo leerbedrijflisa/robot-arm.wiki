@@ -9,9 +9,9 @@ While having that connection we want to check for incomming messages.
 ### ReceiveMessage()
 This function is called in the **update void**. It scans the message and filters out certain  keypresses that we want to give a specific function to. So basically this function filters the message and gives the converted message back.
 ### OnAcceptTcpClient()
-This function is called in the **start void**. It is a _Asynchronous_ function that basically waits for a connection without haveing to pause the player(Unity).
+This function is called in the **start void**. It is a _Asynchronous_ function that basically waits for a connection without having to pause the player(Unity).
 ______
-Here a deeper explanation in chronological order.
+Here is a deeper explanation in chronological order.
 ## Start()
 ####Contains:
 
