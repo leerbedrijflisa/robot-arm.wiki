@@ -17,7 +17,7 @@ The first task of the Network Listener is to wait for incoming connections. It s
 
 Once a connection is established, the Network Listener checks for available data from the client in the `Update()` method.
 
-How it handles Messages from the client
+How it handles messages from the client
 ---------------------------------------
 
 We receive data in the `Update()` method. The if statement waits till the client had send some data(in bytes). Subsequently after conferming that the client had send some data, `FilterDataIntoMessage()` method will take care of filtering out the `enter keypresses`. If there is an`enter keypress`(10 or 13, dependents on the OS) found, the message will be 'cut-off' and send back(the filtering is done), so the message can be shown.
