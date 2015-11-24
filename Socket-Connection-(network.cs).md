@@ -20,11 +20,8 @@ Once a connection is established, the Network Listener checks for available data
 How it handles messages from the client
 ---------------------------------------
 
-We receive data in the `Update()` method. The if statement waits till the client had send some data(in bytes). Subsequently after conferming that the client had send some data, `FilterDataIntoMessage()` method will take care of filtering out the `enter keypresses`. If there is an`enter keypress`(10 or 13, dependents on the OS) found, the message will be 'cut-off' and send back(the filtering is done), so the message can be shown.
+We receive data in the `Update()` method. The if statement waits till the client had send some data(in bytes). Subsequently after conferming that the client had send some data, `FilterDataIntoMessage()` method will take care of filtering out the `enter keypresses`. If there is an`enter keypress`(10 or 13, depends on the OS) found, the message will be 'cut-off' and send back(the filtering is done), so the message can be shown.
 
 #### The reason why we don't use `StreamReader.ReadLine()`
 
-The reason why we use `FilterDataIntoMessage()` method instead of `ReadLine()` is simple because _we_ want to decide when the message gets send not every keypress like `Readline()` does.		
-With `ReadLine()` takes every keypress as a message.	
-With `FilterDataIntoMessage` method we decide to end the message when it finds a `Enter`.	
-
+Becouse `ReadLine()` isen't _asynchronous_ and monobehaviour doesn't have a function that is _asynchronous_ for it.
