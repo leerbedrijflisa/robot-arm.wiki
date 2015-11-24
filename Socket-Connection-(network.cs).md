@@ -13,7 +13,7 @@ Make sure you only have one object with the Network Listener component attached 
 How the Network Listener works
 ------------------------------
 
-The first task of the Network Listener is to wait for incoming connections. It sets up this process in the `Start()` method by calling [`BeginAcceptTcpClient()`](). This waits for the incoming connections asynchronously, otherwise Robot Arm will hang until someone connects to it.
+The first task of the Network Listener is to wait for incoming connections. It sets up this process in the `Start()` method by calling `BeginAcceptTcpClient()`. This waits for the incoming connections asynchronously, otherwise Robot Arm will hang until someone connects to it.
 
 Once a connection is established, the Network Listener checks for available data from the client in the `Update()` method.
 
