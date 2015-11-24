@@ -24,4 +24,4 @@ We receive data in the `Update()` method. The if statement waits till the client
 
 #### The reason why we don't use `StreamReader.ReadLine()`
 
-Becouse `ReadLine()` isen't _asynchronous_ and monobehaviour doesn't have a function that is _asynchronous_ for it.
+Becouse `ReadLine()` isen't _asynchronous_ and monobehaviour doesn't have a function for it.
