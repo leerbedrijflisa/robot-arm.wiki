@@ -15,11 +15,15 @@ How the Network Listener works
 
 The first task of the Network Listener is to wait for incoming connections. It sets up this process in the `Start()` method by calling [`BeginAcceptTcpClient()`](). This waits for the incoming connections asynchronously, otherwise Robot Arm will hang until someone connects to it.
 
-Once a connection is established, the Network Listener checks for available data from the client in the `Update()` method. etc. etc.
+Once a connection is established, the Network Listener checks for available data from the client in the `Update()` method.
+
+How it handles Messages from the client
+---------------------------------------
+
+We receive data in the `Update()` method. The if statement waits till the client had send some data(in bytes). Subsequently after conferming that the client had send some data, `FilterDataIntoMessage()` method will take care of filtering out the `enter keypresses`. If there is an`enter keypress`(10 or 13, dependents on the OS) found, the message will be 'cut-off' and send back(the filtering is done), so the message can be shown.
+
+
 
 * read asynchronously
 * why we don't use StreamReader.ReadLine()
 * split on new line
-
-
-  [`BeginAcceptTcpClient()`]: https://msdn.microsoft.com/en-us/library/system.net.sockets.tcplistener.beginaccepttcpclient(v=vs.110).aspx
