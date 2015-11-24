@@ -25,6 +25,7 @@ We receive data in the `Update()` method. The if statement waits till the client
 #### The reason why we *don't* use `StreamReader.ReadLine()`
 
 The reason why we use `FilterDataIntoMessage()` method instead of `ReadLine()` is simple because _we_ want to decide when the message gets send not every keypress like `Readline()` does.
+
 With `ReadLine()` takes every keypress as a message.
 
 With `FilterDataIntoMessage` method we decide to end the message when it finds a `Enter`.
