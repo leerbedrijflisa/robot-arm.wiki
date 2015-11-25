@@ -6,22 +6,21 @@ External applications can connect to Robot Arm using a socket connection. Robot 
 Using the Network Listener
 --------------------------
 
-`Network.cs` describes a component that listens for incoming connections. You can add the component to any object in the scene, but for clarity it's probably best to create an empty object and call it something like Network Listener.
+`NetworkListener.cs` describes a component that listens for incoming connections. You can add the component to any object in the scene, but for clarity it's probably best to create an empty object and call it something like Network Listener.
 
 Make sure you only have one object with the Network Listener component attached to it, otherwise the script will fail.
 
 How the Network Listener works
 ------------------------------
 
-The first task of the Network Listener is to wait for incoming connections. It sets up this process in the `Start()` method by calling `BeginAcceptTcpClient()`. This waits for the incoming connections asynchronously, otherwise Robot Arm will hang until someone connects to it.
+The first task of the Network Listener is to wait for incoming connections. It sets up this process in the `Start()` method by calling [`BeginAcceptTcpClient()`]. This waits for the incoming connections asynchronously, otherwise Robot Arm will hang until someone connects to it.
 
-Once a connection is established, the Network Listener checks for available data from the client in the `Update()` method.
+### Receiving messages
 
-How it handles messages from the client
----------------------------------------
+Once a connection is established, the Network Listener checks for available data from the client in the `Update()` method. If data is available, `FilterDataIntoMessage()` will take care of splitting the data into distinct messages. Each message ends with a line feed (ASCII character 10). `FilterDataIntoMessage()` ignores carriage returns (ASCII value 13), so it doesn't matter if a message ends in just a line feed (as on Linux and Mac), or with a line feed followed by a carriage return (as on Windows).
 
-We receive data in the `Update()` method. The if statement waits till the client had send some data(in bytes). Subsequently after conferming that the client had send some data, `FilterDataIntoMessage()` method will take care of filtering out the `enter keypresses`. If there is an`enter keypress`(10 or 13, depends on the OS) found, the message will be 'cut-off' and send back(the filtering is done), so the message can be shown.
+`FilterDataIntoMessage()` receives data in chunks to make sure Robot Arm doesn't hang while waiting for available data. Effectively, it works the same as [`StreamReader.ReadLineAsync()`]. We can't use `ReadLineAsync()`, however, because Unity doesn't support `async` and `await`.
 
-#### The reason why we don't use `StreamReader.ReadLine()`
 
-Becouse `ReadLine()` isen't _asynchronous_ and monobehaviour doesn't have a function for it.
+  [`BeginAcceptTcpClient()`]:       https://msdn.microsoft.com/en-us/library/system.net.sockets.tcplistener.beginaccepttcpclient(v=vs.110).aspx
+  [`StreamReader.ReadLineAsync()`]: https://msdn.microsoft.com/en-us/library/system.io.streamreader.readlineasync(v=vs.110).aspx
