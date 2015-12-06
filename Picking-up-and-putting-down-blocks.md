@@ -7,4 +7,8 @@ We go through 3 stage. Either you choose to pick up a block or put down a block.
 ===========================
 ##### Question: Why do we want to check if the any of those booleans are true, why don't we put everything in one function?	
  	  
-Well good question.. The reason behind it is : We want to wait till the robot arm has reached the object onderneath it, and after that pick it up or put a block down. If we put everything in one function it will execute everything at once and will everything make very messy.
+Well good question.. The reason behind it is : 
+
+
+We want to wait till the robot arm has reached the object underneath it(stage 2) and give the instruction that the user 
+We want to wait till the robot arm has reached the object underneath it(stage 2) and and after that pick it up or put a block down and go up again(stage 3). If we put everything in one function it will execute everything at once and will everything make very messy.
