@@ -7,3 +7,7 @@ Iteration 5
 * Scanning a block returns just the color, without `ok`.
 * Changing the speed returns `ok` just like any other command.
 * If you try to grab a block while you are already holding a block, or you try to drop a block while you're not holding any block, the animation still plays to give feedback to the user.
+
+Notes
+-----------
+* The needle gets included in the 
