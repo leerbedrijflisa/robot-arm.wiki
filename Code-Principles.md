@@ -16,8 +16,8 @@
 Use underscores between the core name, and the thing that describes the “aspect”. For instance:
 
 * **GUI buttons states** EnterButton_Active, EnterButton_Inactive
-* **Textures ** DarkVampire_Diffuse, DarkVampire_Normalmap
-* **Skybox ** JungleSky_Top, JungleSky_North
+* **Textures** DarkVampire_Diffuse, DarkVampire_Normalmap
+* **Skybox** JungleSky_Top, JungleSky_North
 * **LOD Groups** DarkVampire_LOD0, DarkVampire_LOD1
 Do not use this convention just to distinguish between different types of items, for instance Rock_Small, Rock_Large should be SmallRock, LargeRock.
 
