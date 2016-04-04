@@ -10,3 +10,9 @@
 1. Some names form a sequence. Use numbers in these names, for example, PathNode0, PathNode1. Always start with 0, not 1.
 1. Do not use numbers for things that don’t form a sequence. For example, Bird0, Bird1, Bird2 should be Flamingo, Eagle, Swallow.
 1. Prefix temporary objects with a double underscore __Player_Backup.
+
+
+
+
+
+source: http://devmag.org.za/2012/07/12/50-tips-for-working-with-unity-best-practices/
