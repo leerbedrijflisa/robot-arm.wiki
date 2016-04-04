@@ -1,5 +1,5 @@
 ## Naming General Principles
-1. Call a thing what it is. A bird should be called Bird <p style='color:red'>This is some red text.</p>.
+1. Call a thing what it is. A bird should be called Bird.
 1. Choose names that can be pronounced and remembered. If you make a Mayan game, do not name your level QuetzalcoatisReturn.
 1. Be consistent. When you choose a name, stick to it.
 1. Use Pascal case, like this: ComplicatedVerySpecificObject. Do not use spaces, underscores, or hyphens, with one exception (see Naming Different Aspects of the Same Thing).
