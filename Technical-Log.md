@@ -1,3 +1,16 @@
+Iteration 7
+-----------
+
+### Iteration decisions
+* -
+
+### Programming complications
+* Ticket #29 (robotArm beweeg vloeiend horizontaal) : 
+To make it move fluently we need to stay in the state that makes the robotArm move horizontally. The problem is after we exit the state the last command will be completed, so we need to some how trigger the `OnAnimationIsDone()` when its done.
+We don't know how to correctly track that.
+
+
+
 Iteration 5
 -----------
 
